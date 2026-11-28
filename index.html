@@ -811,18 +811,14 @@ A sterling hypnosis to remold the soul.</div>
     <div class="contact-box">
       <h3>Start a Conversation ✦</h3>
       <p class="contact-lead">Tell me what you're making. I'd love to hear about it.</p>
-      <!--
-        TO MAKE THIS FORM ACTUALLY SEND EMAILS:
-        1. Create a free account at formspree.io
-        2. Create a new form and get your form ID
-        3. Change the opening tag below to:
-           <form class="cf" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        4. Change the closing </div> to </form>
-      -->
-      <div class="cf">
+      <form class="cf" action="https://formsubmit.co/themirthmancer@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_cc" value="kevinpcullinan@gmail.com">
+        <input type="hidden" name="_subject" value="New inquiry from mirthmancer.com">
+        <input type="hidden" name="_next" value="https://mirthmancer.com">
+        <input type="hidden" name="_captcha" value="false">
         <div class="form-row">
-          <input type="text" name="name" placeholder="Your name">
-          <input type="email" name="email" placeholder="Your email">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
         </div>
         <select name="service">
           <option value="" disabled selected>What are you looking for?</option>
@@ -832,7 +828,7 @@ A sterling hypnosis to remold the soul.</div>
           <option>Audiobook Narration</option>
           <option>Something Else</option>
         </select>
-        <textarea name="message" placeholder="Tell me about your project — the weirder the better."></textarea>
+        <textarea name="message" placeholder="Tell me about your project — the weirder the better." required></textarea>
         <div class="attach-wrap">
           <span class="attach-label-text">Attach a file (optional)</span>
           <label class="attach-drop" id="attach-drop">
@@ -847,7 +843,7 @@ A sterling hypnosis to remold the soul.</div>
           <div class="attach-name" id="attach-name"></div>
         </div>
         <button type="submit" class="cf-submit">Send It ✦</button>
-      </div>
+      </form>
     </div>
   </div>
 </section>
